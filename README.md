@@ -113,3 +113,26 @@ Made by Matthew. Not affiliated with or endorsed by ComfyUI.
 ## License
 
 [MIT License](LICENSE).
+
+## Screenshots
+
+### Matthew Converter
+
+Convert subgraphs into reusable custom nodes directly from the context menu.
+
+![Convert to Custom Node](assets/converter-menu.png)
+
+#### Original subgraph vs. converted custom node
+
+![Before and after conversion](assets/converter-before-after.png)
+
+### Matthew Subgraph Organizer
+
+Organize complex node interfaces with colored, collapsible widget sections.
+
+| Expanded sections | Collapsed sections |
+| :---: | :---: |
+| ![Expanded](assets/organizer-expanded.png) | ![Collapsed](assets/organizer-collapsed.png) |
+
+Keep your workflows clean, compact and easy to navigate.
+
