@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-matthew-converter"
+description = "Convert ComfyUI subgraphs into reusable custom nodes."
+version = "0.8.4"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/matthewjhead/ComfyUI-Matthew-Suite"
+
+[tool.comfy]
+PublisherId = "matthewjhead"
+DisplayName = "Matthew Converter"
+Icon = ""

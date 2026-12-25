@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-matthew-subgraph-organizer"
+description = "Organize ComfyUI widgets with colored and collapsible sections."
+version = "0.4.1"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/matthewjhead/ComfyUI-Matthew-Suite"
+
+[tool.comfy]
+PublisherId = "matthewjhead"
+DisplayName = "Matthew Subgraph Organizer"
+Icon = ""
