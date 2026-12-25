@@ -136,3 +136,11 @@ Organize complex node interfaces with colored, collapsible widget sections.
 
 Keep your workflows clean, compact and easy to navigate.
 
+## ☕ Support the project
+
+If you find my custom nodes useful, consider buying me a coffee!
+
+Your support helps me maintain and improve Matthew Suite,
+develop new features, and upgrade my AI development hardware.
+
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/jpntsyuom)
