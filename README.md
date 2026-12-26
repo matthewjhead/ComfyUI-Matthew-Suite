@@ -1,4 +1,4 @@
-# Matthew Suite for ComfyUI
+﻿# Matthew Suite for ComfyUI
 
 **Turn subgraphs into reusable nodes. Keep complex node interfaces organized.**
 
@@ -6,7 +6,7 @@ A free, open-source collection of extensions for ComfyUI, built around practical
 
 | Extension | Version | Purpose |
 | --- | --- | --- |
-| [Matthew Converter](ComfyUI-Matthew-Converter/) | 0.8.4 beta | Convert a supported subgraph into a reusable custom node |
+| [Matthew Converter](ComfyUI-Matthew-Converter/) | 0.8.5 beta | Convert a supported subgraph into a reusable custom node |
 | [Matthew Subgraph Organizer](ComfyUI-Matthew-Subgraph-Organizer/) | 0.4.1 beta | Add named, colored, collapsible widget sections to subgraphs and converted nodes |
 
 ## Features
@@ -33,7 +33,7 @@ A free, open-source collection of extensions for ComfyUI, built around practical
 
 ## Installation
 
-1. Download the release ZIP, or choose **Code → Download ZIP** on this repository.
+1. Download the release ZIP, or choose **Code â†’ Download ZIP** on this repository.
 2. Extract the archive.
 3. Copy the two extension folders below into your actual `ComfyUI/custom_nodes/` directory, **not inside an additional suite folder**.
 
@@ -147,7 +147,7 @@ Organize complex node interfaces with colored, collapsible widget sections.
 
 Keep your workflows clean, compact and easy to navigate.
 
-## ☕ Support the project
+## â˜• Support the project
 
 If you find my custom nodes useful, consider buying me a coffee!
 
@@ -155,3 +155,4 @@ Your support helps me maintain and improve Matthew Suite,
 develop new features, and upgrade my AI development hardware.
 
 [![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/jpntsyuom)
+
