@@ -86,6 +86,17 @@ This is the first public beta, not a guarantee of compatibility with every Comfy
 - For reproducibility and sharing, preserve the generated JSON definition and the original workflow. Another ComfyUI installation must have the Converter and all referenced node implementations/models.
 - Nodes 2.0 is evolving; the Organizer uses a reversible DOM adapter. If a frontend update breaks its visual headings, switch to classic mode and report the version.
 
+## Compatibility
+
+- Minimum supported ComfyUI version: v0.45.2
+- Tested with ComfyUI v0.45.2 and v0.50.0
+- Classic Canvas and Nodes 2.0 supported
+- No additional Python dependencies required
+- Available through ComfyUI Manager
+
+Older ComfyUI versions may not be compatible due to
+differences in subgraph and widget serialization.
+
 ## Troubleshooting
 
 - Missing context-menu items? Restart ComfyUI, hard-refresh the browser and check the browser console.
