@@ -12,7 +12,7 @@ NODE_DISPLAY_NAME_MAPPINGS = {}
 WEB_DIRECTORY = "./js"
 
 
-def specs(kind, named=None):
+def specs(kind, named=None, optional_socketless=None):
     s = nodes.NODE_CLASS_MAPPINGS[kind].INPUT_TYPES()
     result = {}
 
@@ -23,6 +23,15 @@ def specs(kind, named=None):
         }.items():
             key = prefix + name
             result[key] = spec
+            if (
+                optional_socketless is not None
+                and name in schema.get("optional", {})
+                and name not in schema.get("required", {})
+                and len(spec) > 1
+                and isinstance(spec[1], dict)
+                and spec[1].get("socketless") is True
+            ):
+                optional_socketless.add(key)
             if str(spec[0]) == "COMFY_DYNAMICCOMBO_V3":
                 for option in spec[1].get("options", []):
                     if named is None or option["key"] == named.get(key):
@@ -191,7 +200,8 @@ def compile_graph(g, instance):
         schema = specs(kind)
         args = {}
         named = n.get("widgets_values_named", {})
-        schema = specs(kind, named)
+        optional_socketless = set()
+        schema = specs(kind, named, optional_socketless)
         for p in n.get("inputs", []):
             name = p["name"]
             if name not in schema:
@@ -215,7 +225,7 @@ def compile_graph(g, instance):
                 args[name] = s
             elif name in named:
                 args[name] = ["literal", named[name]]
-            elif "widget" in p:
+            elif "widget" in p and name not in optional_socketless:
                 raise ValueError("Missing named widget value: " + kind + "." + name)
         # Dynamic selectors are fixed inside generated nodes for now.
         for name, spec in schema.items():
